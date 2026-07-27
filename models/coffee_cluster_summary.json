@@ -1,0 +1,78 @@
+{
+  "best_k": 8,
+  "silhouette_scores": {
+    "2": 0.3259,
+    "3": 0.3242,
+    "4": 0.3521,
+    "5": 0.3257,
+    "6": 0.3377,
+    "7": 0.3512,
+    "8": 0.3793
+  },
+  "cluster_summary": [
+    {
+      "cluster": 0,
+      "population_density": 1015.623557113441,
+      "traffic_flow": 548.5897782048775,
+      "competitor_count": 0.369620253164557,
+      "activity_score": 0.4581339561661752,
+      "zone_status": "Sepi"
+    },
+    {
+      "cluster": 1,
+      "population_density": 2103.308697230942,
+      "traffic_flow": 1594.9074525779818,
+      "competitor_count": 0.860655737704918,
+      "activity_score": 1.2242483604276293,
+      "zone_status": "Ramai"
+    },
+    {
+      "cluster": 2,
+      "population_density": 1048.9990073492586,
+      "traffic_flow": 549.1906038852503,
+      "competitor_count": 0.43203230148048455,
+      "activity_score": 0.4627256992628387,
+      "zone_status": "Sepi"
+    },
+    {
+      "cluster": 3,
+      "population_density": 7888.31993384856,
+      "traffic_flow": 1665.5039427498662,
+      "competitor_count": 4.566604127579738,
+      "activity_score": 2.0,
+      "zone_status": "Ramai"
+    },
+    {
+      "cluster": 4,
+      "population_density": 5019.496031051197,
+      "traffic_flow": 820.5474222619654,
+      "competitor_count": 2.656862745098039,
+      "activity_score": 1.12899219523581,
+      "zone_status": "Ramai"
+    },
+    {
+      "cluster": 5,
+      "population_density": 915.9512536753094,
+      "traffic_flow": 557.3662961186234,
+      "competitor_count": 0.3852573018080668,
+      "activity_score": 0.4507681145415681,
+      "zone_status": "Sepi"
+    },
+    {
+      "cluster": 6,
+      "population_density": 1007.5509307073431,
+      "traffic_flow": 556.1446655666817,
+      "competitor_count": 0.41460055096418735,
+      "activity_score": 0.46164668864298036,
+      "zone_status": "Sepi"
+    },
+    {
+      "cluster": 7,
+      "population_density": 2263.565209050677,
+      "traffic_flow": 1611.9715247084357,
+      "competitor_count": 0.9559902200488998,
+      "activity_score": 1.254809622293467,
+      "zone_status": "Ramai"
+    }
+  ]
+}
